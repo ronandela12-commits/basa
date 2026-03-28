@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardLeaderboardItem"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/white"
+    android:layout_marginBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="14dp">
+
+        <!-- Rank number / medal -->
+        <TextView
+            android:id="@+id/txtRank"
+            android:layout_width="32dp"
+            android:layout_height="wrap_content"
+            android:text="4"
+            android:textSize="15sp"
+            android:textColor="#AAAAAA"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="center"
+            android:layout_marginEnd="10dp"/>
+
+        <!-- Avatar initials circle -->
+        <TextView
+            android:id="@+id/txtAvatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="JD"
+            android:textSize="13sp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/poppins_semibold"
+            android:gravity="center"
+            android:background="@drawable/bg_avatar"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Name + meta -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Juan dela Cruz"
+                android:textSize="13sp"
+                android:textColor="#222222"
+                android:fontFamily="@font/poppins_semibold"/>
+
+            <TextView
+                android:id="@+id/txtMeta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="13 articles · 7🔥 streak"
+                android:textSize="10sp"
+                android:textColor="#AAAAAA"
+                android:fontFamily="@font/poppins_light"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Score -->
+        <TextView
+            android:id="@+id/txtScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="78%"
+            android:textSize="16sp"
+            android:textColor="#7B2FBE"
+            android:fontFamily="@font/poppins_bold"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

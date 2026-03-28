@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/scrollView"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="30dp"
+        android:paddingBottom="25dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/txtSignUpTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Sign Up"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_extrabold"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/txtSignUpSubtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="As a Student"
+            android:textSize="15sp"
+            android:textColor="#7B2FBE"
+            android:fontFamily="@font/poppins_light"
+            android:gravity="center"
+            android:layout_marginTop="-5dp"
+            app:layout_constraintTop_toBottomOf="@id/txtSignUpTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Last Name Label -->
+        <TextView
+            android:id="@+id/lblLastName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="LAST NAME"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/txtSignUpSubtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Last Name -->
+        <EditText
+            android:id="@+id/etLastName"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:hint="e.g. Dela Cruz"
+            android:textColorHint="#C4B5D9"
+            android:textColor="#2D0F6F"
+            android:inputType="textPersonName"
+            android:background="@drawable/bg_input_modern"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/lblLastName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- First Name Label -->
+        <TextView
+            android:id="@+id/lblFirstName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="FIRST NAME"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            app:layout_constraintTop_toBottomOf="@id/etLastName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- First Name -->
+        <EditText
+            android:id="@+id/etFirstName"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:hint="e.g. Juan"
+            android:textColorHint="#C4B5D9"
+            android:textColor="#2D0F6F"
+            android:inputType="textPersonName"
+            android:background="@drawable/bg_input_modern"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/lblFirstName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Birthdate Label -->
+        <TextView
+            android:id="@+id/lblBirthdate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="BIRTHDATE"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            app:layout_constraintTop_toBottomOf="@id/etFirstName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/lblAge"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            app:layout_constraintHorizontal_weight="2"/>
+
+        <!-- Age Label -->
+        <TextView
+            android:id="@+id/lblAge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="AGE"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            android:layout_marginStart="10dp"
+            app:layout_constraintTop_toBottomOf="@id/etFirstName"
+            app:layout_constraintStart_toEndOf="@id/lblBirthdate"
+            app:layout_constraintEnd_toStartOf="@id/lblGender"
+            app:layout_constraintHorizontal_weight="1"/>
+
+        <!-- Gender Label -->
+        <TextView
+            android:id="@+id/lblGender"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="GENDER"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            android:layout_marginStart="10dp"
+            app:layout_constraintTop_toBottomOf="@id/etFirstName"
+            app:layout_constraintStart_toEndOf="@id/lblAge"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_weight="1"/>
+
+        <!-- Birthdate -->
+        <EditText
+            android:id="@+id/spinnerBirthdate"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:hint="MM/DD/YYYY"
+            android:textColorHint="#C4B5D9"
+            android:textColor="#2D0F6F"
+            android:focusable="false"
+            android:gravity="center"
+            android:focusableInTouchMode="false"
+            android:cursorVisible="false"
+            android:clickable="true"
+            android:background="@drawable/bg_input_modern"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/lblBirthdate"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/spinnerAge"
+            app:layout_constraintHorizontal_weight="2"/>
+
+        <!-- Age Spinner -->
+        <Spinner
+            android:id="@+id/spinnerAge"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_spinner_outline"
+            android:layout_marginTop="6dp"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/poppins_light"
+            app:layout_constraintTop_toBottomOf="@id/lblAge"
+            app:layout_constraintStart_toEndOf="@id/spinnerBirthdate"
+            app:layout_constraintEnd_toStartOf="@id/spinnerGender"
+            app:layout_constraintHorizontal_weight="1"/>
+
+        <!-- Gender Spinner -->
+        <Spinner
+            android:id="@+id/spinnerGender"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_spinner_outline"
+            android:layout_marginTop="6dp"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/poppins_light"
+            app:layout_constraintTop_toBottomOf="@id/lblGender"
+            app:layout_constraintStart_toEndOf="@id/spinnerAge"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_weight="1"/>
+
+        <!-- Grade Label -->
+        <TextView
+            android:id="@+id/lblGrade"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="GRADE"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            app:layout_constraintTop_toBottomOf="@id/spinnerBirthdate"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/lblStrand"
+            app:layout_constraintHorizontal_weight="1"/>
+
+        <!-- Strand Label -->
+        <TextView
+            android:id="@+id/lblStrand"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="STRAND"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            android:layout_marginStart="10dp"
+            app:layout_constraintTop_toBottomOf="@id/spinnerBirthdate"
+            app:layout_constraintStart_toEndOf="@id/lblGrade"
+            app:layout_constraintEnd_toStartOf="@id/lblSection"
+            app:layout_constraintHorizontal_weight="1.5"/>
+
+        <!-- Section Label -->
+        <TextView
+            android:id="@+id/lblSection"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="SECTION"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            android:layout_marginStart="10dp"
+            app:layout_constraintTop_toBottomOf="@id/spinnerBirthdate"
+            app:layout_constraintStart_toEndOf="@id/lblStrand"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_weight="1.5"/>
+
+        <!-- Grade Spinner -->
+        <Spinner
+            android:id="@+id/spinnerGrade"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_spinner_outline"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/poppins_light"
+            app:layout_constraintTop_toBottomOf="@id/lblGrade"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/spinnerStrand"
+            app:layout_constraintHorizontal_weight="1"/>
+
+        <!-- Strand Spinner -->
+        <Spinner
+            android:id="@+id/spinnerStrand"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_spinner_outline"
+            android:layout_marginTop="6dp"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/poppins_light"
+            app:layout_constraintTop_toBottomOf="@id/lblStrand"
+            app:layout_constraintStart_toEndOf="@id/spinnerGrade"
+            app:layout_constraintEnd_toStartOf="@id/spinnerSection"
+            app:layout_constraintHorizontal_weight="1.5"/>
+
+        <!-- Section Spinner -->
+        <Spinner
+            android:id="@+id/spinnerSection"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_spinner_outline"
+            android:layout_marginTop="6dp"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/poppins_light"
+            app:layout_constraintTop_toBottomOf="@id/lblSection"
+            app:layout_constraintStart_toEndOf="@id/spinnerStrand"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_weight="1.5"/>
+
+        <!-- ID Verification Label -->
+        <TextView
+            android:id="@+id/lblIdVerification"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID Verification"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginTop="18dp"
+            app:layout_constraintTop_toBottomOf="@id/spinnerGrade"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- Submit ID Card -->
+        <LinearLayout
+            android:id="@+id/cardSubmitId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="14dp"
+            android:background="@drawable/bg_id_card_dashed"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintTop_toBottomOf="@id/lblIdVerification"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/cardScanFace">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="36dp"
+                android:src="@drawable/face"
+                android:scaleType="fitCenter"
+                android:contentDescription="ID preview"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submit your ID here"
+                android:textSize="10sp"
+                android:textColor="#7B2FBE"
+                android:fontFamily="@font/poppins_medium"
+                android:gravity="center"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- Scan Face Card -->
+        <LinearLayout
+            android:id="@+id/cardScanFace"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="14dp"
+            android:background="@drawable/bg_id_card_dashed"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintTop_toBottomOf="@id/lblIdVerification"
+            app:layout_constraintStart_toEndOf="@id/cardSubmitId"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="36dp"
+                android:src="@drawable/id"
+                android:scaleType="fitCenter"
+                android:contentDescription="Face preview"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scan your face here"
+                android:textSize="10sp"
+                android:textColor="#7B2FBE"
+                android:fontFamily="@font/poppins_medium"
+                android:gravity="center"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- Email Label -->
+        <TextView
+            android:id="@+id/lblEmail"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="EMAIL"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="18dp"
+            app:layout_constraintTop_toBottomOf="@id/cardSubmitId"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:hint="e.g. juan@email.com"
+            android:textColorHint="#C4B5D9"
+            android:textColor="#2D0F6F"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/bg_input_modern"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/lblEmail"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Password Label -->
+        <TextView
+            android:id="@+id/lblPassword"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="PASSWORD"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            app:layout_constraintTop_toBottomOf="@id/etEmail"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:hint="Min. 8 characters"
+            android:textColorHint="#C4B5D9"
+            android:textColor="#2D0F6F"
+            android:inputType="textPassword"
+            android:background="@drawable/bg_input_modern"
+            android:paddingStart="14dp"
+            android:paddingEnd="52dp"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/lblPassword"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageButton
+            android:id="@+id/btnTogglePassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/baseline_remove_red_eye_24"
+            android:tint="#7B2FBE"
+            android:padding="12dp"
+            android:contentDescription="Toggle password visibility"
+            app:layout_constraintTop_toTopOf="@id/etPassword"
+            app:layout_constraintBottom_toBottomOf="@id/etPassword"
+            app:layout_constraintEnd_toEndOf="@id/etPassword"/>
+
+        <!-- Confirm Password Label -->
+        <TextView
+            android:id="@+id/lblConfirmPassword"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="CONFIRM PASSWORD"
+            android:textSize="11sp"
+            android:textColor="#3A0CA3"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.07"
+            android:layout_marginTop="14dp"
+            app:layout_constraintTop_toBottomOf="@id/etPassword"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Confirm Password -->
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:hint="Re-enter your password"
+            android:textColorHint="#C4B5D9"
+            android:textColor="#2D0F6F"
+            android:inputType="textPassword"
+            android:background="@drawable/bg_input_modern"
+            android:paddingStart="14dp"
+            android:paddingEnd="52dp"
+            android:textSize="13sp"
+            android:fontFamily="@font/poppins_light"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/lblConfirmPassword"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageButton
+            android:id="@+id/btnToggleConfirmPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/baseline_remove_red_eye_24"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:tint="#7B2FBE"
+            android:padding="12dp"
+            android:contentDescription="Toggle confirm password visibility"
+            app:layout_constraintTop_toTopOf="@id/etConfirmPassword"
+            app:layout_constraintBottom_toBottomOf="@id/etConfirmPassword"
+            app:layout_constraintEnd_toEndOf="@id/etConfirmPassword"/>
+
+        <!-- Sign Up Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSignUp"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:text="Sign Up"
+            android:textSize="15sp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/poppins_semibold"
+            app:backgroundTint="#3A0CA3"
+            app:cornerRadius="14dp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/etConfirmPassword"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- ProgressBar -->
+        <ProgressBar
+            android:id="@+id/progressSignUp"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:indeterminateTint="#3A0CA3"
+            android:visibility="gone"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/btnSignUp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Login link -->
+        <TextView
+            android:id="@+id/txtLoginLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Login"
+            android:textSize="13sp"
+            android:textColor="#7B2FBE"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginTop="12dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintTop_toBottomOf="@id/progressSignUp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

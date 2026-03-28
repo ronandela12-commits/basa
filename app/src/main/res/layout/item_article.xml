@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="@color/white"
+    android:layout_marginBottom="10dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Difficulty color bar -->
+        <View
+            android:id="@+id/viewDifficultyBar"
+            android:layout_width="5dp"
+            android:layout_height="match_parent"
+            android:minHeight="70dp"
+            android:background="#7B2FBE"/>
+
+        <!-- Article info -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/txtArticleType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="INFORMATIONAL"
+                android:textSize="9sp"
+                android:textColor="#000000"
+                android:fontFamily="@font/poppins_medium"
+                android:letterSpacing="0.06"/>
+
+            <TextView
+                android:id="@+id/txtArticleTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Article Title"
+                android:textSize="13sp"
+                android:textColor="#222222"
+                android:fontFamily="@font/poppins_semibold"
+                android:lineSpacingMultiplier="1.2"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/txtArticleMeta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5 questions · ~8 min read"
+                android:textSize="10sp"
+                android:textColor="#000000"
+                android:fontFamily="@font/poppins_light"
+                android:layout_marginTop="3dp"/>
+
+        </LinearLayout>
+
+        <!-- Right side: badge + score -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingEnd="12dp">
+
+            <TextView
+                android:id="@+id/txtDifficultyBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MED"
+                android:textSize="9sp"
+                android:textColor="#7B2FBE"
+                android:fontFamily="@font/poppins_semibold"
+                android:background="@drawable/bg_badge_purple"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"/>
+
+            <!-- Score (shown if already attempted) -->
+            <TextView
+                android:id="@+id/txtScore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="80%"
+                android:textSize="10sp"
+                android:textColor="#7B2FBE"
+                android:fontFamily="@font/poppins_semibold"
+                android:visibility="gone"
+                android:layout_marginTop="4dp"/>
+
+            <!-- Lock overlay — covers entire card when locked -->
+            <TextView
+                android:id="@+id/overlayLocked"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="🔒"
+                android:textSize="20sp"
+                android:gravity="center_vertical|end"
+                android:paddingEnd="16dp"
+                android:background="#55000000"
+                android:visibility="gone"/>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

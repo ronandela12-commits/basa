@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_wave_bottom.xml — use this version for the actual wave curve -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="80dp"
+    android:viewportWidth="360"
+    android:viewportHeight="80">
+
+    <!-- Purple background fill above the wave -->
+    <path
+        android:fillColor="#7B2FBE"
+        android:pathData="M0,0 L360,0 L360,40 Q270,80 180,40 Q90,0 0,40 Z"/>
+
+    <!-- White fill below the wave -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,40 Q90,0 180,40 Q270,80 360,40 L360,80 L0,80 Z"/>
+
+</vector>

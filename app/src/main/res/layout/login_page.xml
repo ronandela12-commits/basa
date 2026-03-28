@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/viewPurpleTop"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@android:color/transparent"
+            app:layout_constraintBottom_toBottomOf="@+id/imgLogo"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="270dp"
+            android:layout_height="220dp"
+            android:src="@drawable/logo_final"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="48dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Title: deep, rich purple for strong presence -->
+        <TextView
+            android:id="@+id/txtBasa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-100dp"
+            android:fontFamily="@font/poppins_bold"
+            android:letterSpacing="0.02"
+            android:textColor="#3A0CA3"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imgLogo"/>
+
+        <!-- Subtitle: medium purple, softer than title -->
+        <TextView
+            android:id="@+id/txtSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:fontFamily="@font/poppins_light"
+            android:text="Welcome back! Sign in to continue."
+            android:textColor="#7B2FBE"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.496"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtBasa" />
+
+        <!-- viewWave: 0dp height, purely an invisible ID anchor -->
+        <ImageView
+            android:id="@+id/viewWave"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintTop_toBottomOf="@id/txtSubtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Card: white background with subtle shadow -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardForm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-20dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="40dp"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:layout_constraintTop_toBottomOf="@id/txtSubtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="28dp"
+                android:paddingEnd="28dp"
+                android:paddingTop="32dp"
+                android:paddingBottom="32dp">
+
+                <!-- Field label: bold deep purple, high contrast -->
+                <TextView
+                    android:id="@+id/lblEmail"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="EMAIL"
+                    android:textSize="11sp"
+                    android:textColor="#3A0CA3"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:letterSpacing="0.07"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <!-- Input text: dark readable purple; hint: light lavender -->
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:hint="you@example.com"
+                    android:textColorHint="#C4B5D9"
+                    android:textColor="#2D0F6F"
+                    android:inputType="textEmailAddress"
+                    android:background="@drawable/bg_input_modern"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="14dp"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/poppins_light"
+                    android:drawableStart="@drawable/email"
+                    android:drawablePadding="1dp"
+                    android:layout_marginTop="8dp"
+                    app:layout_constraintTop_toBottomOf="@id/lblEmail"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <!-- Field label: bold deep purple, same style as EMAIL -->
+                <TextView
+                    android:id="@+id/lblPassword"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="PASSWORD"
+                    android:textSize="11sp"
+                    android:textColor="#3A0CA3"
+                    android:fontFamily="@font/poppins_semibold"
+                    android:letterSpacing="0.07"
+                    android:layout_marginTop="18dp"
+                    app:layout_constraintTop_toBottomOf="@id/etEmail"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <!-- Input text: dark readable purple; hint: light lavender -->
+                <EditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:hint="Password"
+                    android:textColorHint="#C4B5D9"
+                    android:textColor="#2D0F6F"
+                    android:inputType="textPassword"
+                    android:background="@drawable/bg_input_modern"
+                    android:paddingStart="15dp"
+                    android:paddingEnd="52dp"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/poppins_light"
+                    android:drawableStart="@drawable/lock"
+                    android:drawablePadding="7dp"
+                    android:layout_marginTop="8dp"
+                    app:layout_constraintTop_toBottomOf="@id/lblPassword"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <ImageButton
+                    android:id="@+id/btnTogglePassword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/baseline_remove_red_eye_24"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:tint="#7B2FBE"
+                    android:padding="12dp"
+                    app:layout_constraintTop_toTopOf="@id/etPassword"
+                    app:layout_constraintBottom_toBottomOf="@id/etPassword"
+                    app:layout_constraintEnd_toEndOf="@id/etPassword"/>
+
+                <!-- Sign in button: white text on deep purple -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLogin"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:text="Sign in"
+                    android:textSize="15sp"
+                    android:textColor="#FFFFFF"
+                    android:fontFamily="@font/poppins_semibold"
+                    app:backgroundTint="#3A0CA3"
+                    app:cornerRadius="14dp"
+                    android:layout_marginTop="28dp"
+                    app:layout_constraintTop_toBottomOf="@id/etPassword"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <!-- Forgot password: medium purple, secondary action -->
+                <TextView
+                    android:id="@+id/txtForgotPassword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Forgot your password?"
+                    android:textSize="13sp"
+                    android:textColor="#7B2FBE"
+                    android:fontFamily="@font/poppins_light"
+                    android:layout_marginTop="20dp"
+                    app:layout_constraintTop_toBottomOf="@id/btnLogin"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <LinearLayout
+                    android:id="@+id/layoutSignUp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintTop_toBottomOf="@id/txtForgotPassword"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent">
+
+                    <!-- Muted lavender for the static prompt text -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Doesn't have an account yet? "
+                        android:textSize="13sp"
+                        android:textColor="#7B2FBE"
+                        android:fontFamily="@font/poppins_light"/>
+
+                    <!-- Sign Up link: vivid accent purple, stands out -->
+                    <TextView
+                        android:id="@+id/txtSignUpLink"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sign Up"
+                        android:textSize="13sp"
+                        android:textColor="#7B2FBE"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:clickable="true"
+                        android:focusable="true"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
